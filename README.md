@@ -1,4 +1,16 @@
 ## Hi there 👋
+My name is Aleksa, I'm a programmer from Serbia.
+
+My core tech stack includes:
+- Python
+- Flask, FastAPI for web projects
+- C for performance intensive apps
+- PostgreSQL
+- SQLite
+- JavaScript (+ React for complex FE)
+- HTML + CSS (+ Jinja2 for SSR)
+
+Don't be suprised to find any other language / technology in my projects, you never know where my curiosity may take me.
 
 ## My Published Projects
 - [My Dev Blog](https://aleksa-dev-blog.onrender.com/)
