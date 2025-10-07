@@ -1,7 +1,17 @@
 ## Hi there 👋
-My name is Aleksa, I'm a programmer from Serbia.
+My name is Aleksa, I'm a programmer from Serbia. I mostly do fullstack web development with Python and associated tools for web development.
+Through my personal projects, I'm learning C and learning to build emulators for some ~~old~~ legendary game consoles.
 
-My core tech stack includes:
+I also love terminal / CLI based tools so you may see me build some those in a variety of languages.
+
+## My Published Projects
+- [My Dev Blog](https://aleksa-dev-blog.onrender.com/)
+- Resume Builder [COMING SOON]
+
+
+
+## Core Tech Stack
+The main technologies that use in my projects:
 - Python
 - Flask, FastAPI for web projects
 - C for performance intensive apps
@@ -12,9 +22,9 @@ My core tech stack includes:
 
 Don't be suprised to find any other language / technology in my projects, you never know where my curiosity may take me.
 
-## My Published Projects
-- [My Dev Blog](https://aleksa-dev-blog.onrender.com/)
-- Resume Builder [COMING SOON]
+## 📫 How to reach me
+If you want to get in contact with me, just shoot me an email here: aleksavidovic8@gmail.com
+Or add me on Linkedin -- there should be a link left from here.
 
 <!--
 **aleksavidovic/aleksavidovic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
