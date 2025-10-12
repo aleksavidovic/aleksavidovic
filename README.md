@@ -6,7 +6,7 @@ I also love terminal / CLI based tools so you may see me build some those in a v
 
 ## My Published Projects
 - [My Dev Blog](https://aleksa-dev-blog.onrender.com/)
-- Resume Builder [COMING SOON]
+- [Resume Builder](https://web-resume-builder.onrender.com/)
 
 
 
